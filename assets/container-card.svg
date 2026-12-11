@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="147" viewBox="0 0 880 147" role="img" aria-labelledby="title desc">
+<title id="title">Container</title><desc id="desc">Android browser / per-site storage. IN DEVELOPMENT.</desc>
+<defs><linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#19263D"/><stop offset="1" stop-color="#0C1323"/></linearGradient><clipPath id="round"><rect x="1" y="1" width="878" height="145" rx="18"/></clipPath></defs>
+<g clip-path="url(#round)">
+<rect width="880" height="147" fill="url(#panel)"/><rect width="7" height="147" fill="#D5FA61"/>
+<rect x="30" y="25" width="91" height="96" rx="14" fill="#0B1323" stroke="#40516B"/>
+<g stroke="#D5FA61" fill="#102131" stroke-width="2" stroke-linejoin="round"><path d="m48 75 27-14 27 14-27 14Z m0 0v10l27 14 27-14V75"/><path d="m48 60 27-14 27 14-27 14Z m0 0v10l27 14 27-14V60"/><path d="M75 74v10m0 5v10" fill="none"/></g>
+<text x="148" y="35" font-family="Consolas, Liberation Mono, monospace" font-size="12" fill="#D5FA61" font-weight="700" letter-spacing="1.8">PROJECT / 01</text>
+<text x="145" y="83" font-family="Consolas, Liberation Mono, monospace" font-size="46" fill="#F5F7FC" font-weight="700" letter-spacing="-1.5">Container</text>
+<text x="148" y="113" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#B4C4D8" >Android browser / per-site storage</text>
+<rect x="682" y="23" width="168" height="28" rx="14" fill="#D5FA61" fill-opacity=".09" stroke="#D5FA61" stroke-opacity=".48"/>
+<text x="766" y="41" font-family="Consolas, Liberation Mono, monospace" font-size="12" fill="#D5FA61" text-anchor="middle" font-weight="700" letter-spacing="1">IN DEVELOPMENT</text>
+<path d="M819 98h23m-8-8 8 8-8 8" stroke="#D5FA61" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g><rect x="1" y="1" width="878" height="145" rx="18" fill="none" stroke="#506382"/>
+</svg>

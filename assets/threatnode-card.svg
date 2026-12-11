@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="147" viewBox="0 0 880 147" role="img" aria-labelledby="title desc">
+<title id="title">ThreatNode</title><desc id="desc">Browser extension / local threat signals. PROTOTYPE.</desc>
+<defs><linearGradient id="panel" x2="100%" y2="100%"><stop stop-color="#19263D"/><stop offset="1" stop-color="#0C1323"/></linearGradient><clipPath id="round"><rect x="1" y="1" width="878" height="145" rx="18"/></clipPath></defs>
+<g clip-path="url(#round)">
+<rect width="880" height="147" fill="url(#panel)"/><rect width="7" height="147" fill="#68E1E6"/>
+<rect x="30" y="25" width="91" height="96" rx="14" fill="#0B1323" stroke="#40516B"/>
+<g stroke="#68E1E6" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M75 44 99 55v18c0 11-9 22-24 29-15-7-24-18-24-29V55Z" fill="#102131"/><path d="M57 75h10l4-8 6 16 5-11h10"/></g>
+<text x="148" y="35" font-family="Consolas, Liberation Mono, monospace" font-size="12" fill="#68E1E6" font-weight="700" letter-spacing="1.8">PROJECT / 02</text>
+<text x="145" y="83" font-family="Consolas, Liberation Mono, monospace" font-size="46" fill="#F5F7FC" font-weight="700" letter-spacing="-1.5">ThreatNode</text>
+<text x="148" y="113" font-family="Consolas, Liberation Mono, monospace" font-size="18" fill="#B4C4D8" >Browser extension / local threat signals</text>
+<rect x="726" y="23" width="124" height="28" rx="14" fill="#68E1E6" fill-opacity=".09" stroke="#68E1E6" stroke-opacity=".48"/>
+<text x="788" y="41" font-family="Consolas, Liberation Mono, monospace" font-size="12" fill="#68E1E6" text-anchor="middle" font-weight="700" letter-spacing="1">PROTOTYPE</text>
+<path d="M819 98h23m-8-8 8 8-8 8" stroke="#68E1E6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g><rect x="1" y="1" width="878" height="145" rx="18" fill="none" stroke="#506382"/>
+</svg>
